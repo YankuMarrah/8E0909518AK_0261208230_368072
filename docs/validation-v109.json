@@ -1,0 +1,18 @@
+{
+  "release": "v109",
+  "source_validation_status": "PASS nominal temperature-axis unit refinement XML/storage invariants",
+  "data_views": 1044,
+  "root_ids": 1047,
+  "runtime_fields_exercised_in_source_project": 1956,
+  "runtime_cells_exercised_in_source_project": 33070,
+  "legacy_fields_with_unverified_semantics": 619,
+  "source_clean_reproduction": "PASS; expanded XDF reproduced byte-identically",
+  "xdf_sha256": "f6bf1a82d501d97d8a530e3d250cb05994bd90f874f5df4bbf618bd8164da744",
+  "reference_bin_sha256": "4ae0cb57b458cf25a4a6a74c0b116e23c01997b8b775a82781299304e09a4c98",
+  "native_tunerpro_import": "not verified",
+  "hardware_or_flash_readiness": "not verified",
+  "scope": "Source-project evidence summary; repository checks independently verify XML, object IDs and published hashes. No firmware BIN or raw research corpus is distributed.",
+  "retained_legacy_patches": 2,
+  "retained_legacy_checksum_entries": 1,
+  "source_summary_correction": "Source README labels three legacy patches; independent XML inspection identifies two XDFPATCH and one XDFCHECKSUM."
+}
